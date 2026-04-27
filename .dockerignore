@@ -1,0 +1,44 @@
+# Version control
+.git
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Development files
+notebooks/
+docs/
+*.ipynb
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (never include secrets)
+.env
+.env.local
+.env.production
+
+# Test files
+tests/
+test_*.py
+
+# Dev-only requirements
+src/main/python/requirements-dev.txt

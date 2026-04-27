@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "streamlit",
+      "runtimeExecutable": "streamlit",
+      "runtimeArgs": ["run", "src/main/python/app.py"],
+      "port": 8501
+    },
+    {
+      "name": "jupyter",
+      "runtimeExecutable": "jupyter",
+      "runtimeArgs": ["notebook", "notebooks/purchase_intent_classifier_poc.ipynb"],
+      "port": 8888
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Development dependencies (extends production requirements)
+-r requirements.txt
+jupyter>=1.0.0
+umap-learn>=0.5.0

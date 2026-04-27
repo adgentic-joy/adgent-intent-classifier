@@ -1,0 +1,96 @@
+# Anthropic-inspired light theme for AEO Purchase Intent Classifier
+# Reference: https://docs.streamlit.io/develop/concepts/configuration/theming
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+enableStaticServing = true
+port = 8080
+address = "0.0.0.0"
+
+# --- Custom Fonts (Space Grotesk + Space Mono) ---
+# Space Grotesk — clean geometric sans-serif used in the Anthropic-inspired theme
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqUtELg.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Kfk3HqUtELg.woff2"
+weight = 500
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Bfg3HqUtELg.woff2"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4PPg3HqUtELg.woff2"
+weight = 700
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGroteskHeader"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Bfg3HqUtELg.woff2"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGroteskHeader"
+url = "https://fonts.gstatic.com/s/spacegrotesk/v16/V8mDoQDjQSkFtoMM3T6r8E7mPbF4PPg3HqUtELg.woff2"
+weight = 700
+style = "normal"
+
+# Space Mono — monospace companion
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://fonts.gstatic.com/s/spacemono/v13/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://fonts.gstatic.com/s/spacemono/v13/i7dMIFZifjKcF5UAWdDRaPpZYFKQHwyVd3U.woff2"
+weight = 700
+style = "normal"
+
+# --- Theme Colors (Anthropic-inspired warm palette) ---
+[theme]
+base = "light"
+font = "SpaceGrotesk, sans-serif"
+headingFont = "SpaceGroteskHeader, sans-serif"
+codeFont = "SpaceMono, monospace"
+
+primaryColor = "#bb5a38"
+backgroundColor = "#f4f3ed"
+secondaryBackgroundColor = "#ecebe3"
+textColor = "#3d3a2a"
+linkColor = "#bb5a38"
+borderColor = "#d3d2ca"
+codeTextColor = "#3d3a2a"
+codeBackgroundColor = "#ecebe4"
+
+baseRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+# Semantic colors for alerts/badges
+greenColor = "#6b8f71"
+greenBackgroundColor = "#e8f0e9"
+orangeColor = "#b08d57"
+orangeBackgroundColor = "#f3eddf"
+redColor = "#c25650"
+redBackgroundColor = "#f5e8e7"
+blueColor = "#7a8b99"
+blueBackgroundColor = "#e8ecf0"
+
+# --- Sidebar ---
+[theme.sidebar]
+backgroundColor = "#e8e7dd"
+secondaryBackgroundColor = "#ecebe3"
